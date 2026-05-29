@@ -1,0 +1,428 @@
+{
+  "version": "0.1.0",
+  "scope": "financial_marketing_copy_compliance_review",
+  "riskTypes": [
+    {
+      "code": "GUARANTEED_RETURN",
+      "name": "Guaranteed Return",
+      "description": "Guaranteed principal, guaranteed interest, guaranteed return, or similar absolute return promise."
+    },
+    {
+      "code": "WEAKEN_RISK_DISCLOSURE",
+      "name": "Weaken Risk Disclosure",
+      "description": "Wording that weakens, hides, or downplays investment risk."
+    },
+    {
+      "code": "SUITABILITY_GENERALIZATION",
+      "name": "Suitability Generalization",
+      "description": "Generalized suitability claims that ignore investor classification and risk tolerance."
+    },
+    {
+      "code": "EXAGGERATED_MARKETING",
+      "name": "Exaggerated Marketing",
+      "description": "Exaggerated, absolute, or unverifiable promotional claims."
+    },
+    {
+      "code": "INDUCEMENT",
+      "name": "Inducement",
+      "description": "Marketing language that may improperly induce quick purchase decisions."
+    },
+    {
+      "code": "INSIDER_HINT",
+      "name": "Insider Hint",
+      "description": "Hints about inside information, private channels, privileged certainty, or advance knowledge."
+    },
+    {
+      "code": "MISSING_RISK_DISCLOSURE",
+      "name": "Missing Risk Disclosure",
+      "description": "Marketing copy that discusses returns or product benefits while omitting necessary risk disclosure."
+    }
+  ],
+  "rules": [
+    {
+      "ruleCode": "GUARANTEED_RETURN_001",
+      "riskType": "GUARANTEED_RETURN",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["保本保息", "保证收益", "承诺收益", "到期保证兑付"],
+      "description": "Marketing copy must not promise principal protection or guaranteed returns unless supported by valid product terms and compliant disclosure.",
+      "suggestion": "Remove guaranteed-return wording and add clear uncertainty and risk disclosure.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "GUARANTEED_RETURN_002",
+      "riskType": "GUARANTEED_RETURN",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["稳赚不赔", "只赚不亏", "零亏损", "稳赚"],
+      "description": "Absolute profit claims may mislead investors into believing there is no loss risk.",
+      "suggestion": "Replace absolute profit claims with neutral descriptions and risk reminders.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "GUARANTEED_RETURN_003",
+      "riskType": "GUARANTEED_RETURN",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["收益锁定", "锁定收益", "固定赚", "收益兜底"],
+      "description": "Locked or covered return wording may imply a guaranteed result.",
+      "suggestion": "Clarify that projected or historical returns do not represent future performance.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "GUARANTEED_RETURN_004",
+      "riskType": "GUARANTEED_RETURN",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["本金安全无忧", "本金绝对安全", "本金无风险", "本金不受损失"],
+      "description": "Absolute principal safety claims may weaken investor understanding of risk.",
+      "suggestion": "Use product-specific risk language and avoid absolute safety statements.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "GUARANTEED_RETURN_005",
+      "riskType": "GUARANTEED_RETURN",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["保底收益", "最低收益保证", "收益有保障", "收益保证到账"],
+      "description": "Minimum-return or guaranteed-arrival statements may create an improper return promise.",
+      "suggestion": "Remove guaranteed minimum-return wording unless reviewed and supported by approved disclosures.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "WEAKEN_RISK_DISCLOSURE_001",
+      "riskType": "WEAKEN_RISK_DISCLOSURE",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["无风险", "没有风险", "完全无风险", "风险为零"],
+      "description": "No-risk wording directly weakens risk disclosure.",
+      "suggestion": "State that investment involves risk and investors should read product documents carefully.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "WEAKEN_RISK_DISCLOSURE_002",
+      "riskType": "WEAKEN_RISK_DISCLOSURE",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["风险极低", "几乎没风险", "基本没风险", "风险很小"],
+      "description": "Overly weak risk wording may misrepresent product risk.",
+      "suggestion": "Use approved risk-level language and describe major risk factors.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "WEAKEN_RISK_DISCLOSURE_003",
+      "riskType": "WEAKEN_RISK_DISCLOSURE",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["放心买", "闭眼买", "安心配置", "不用担心波动"],
+      "description": "Comfort-oriented wording may downplay the need for risk assessment.",
+      "suggestion": "Avoid emotional assurance and add a reminder about suitability and risk tolerance.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "WEAKEN_RISK_DISCLOSURE_004",
+      "riskType": "WEAKEN_RISK_DISCLOSURE",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["稳如存款", "和存款一样稳", "类存款", "存款替代"],
+      "description": "Comparing investment products with deposits may weaken risk perception.",
+      "suggestion": "Avoid deposit-like comparisons unless the approved product disclosure supports the comparison.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "WEAKEN_RISK_DISCLOSURE_005",
+      "riskType": "WEAKEN_RISK_DISCLOSURE",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["无需关注风险", "不用看风险揭示", "风险可以忽略", "波动不用管"],
+      "description": "Marketing copy must not tell investors to ignore risk documents or risk factors.",
+      "suggestion": "Keep risk document reading reminders visible and clear.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "SUITABILITY_GENERALIZATION_001",
+      "riskType": "SUITABILITY_GENERALIZATION",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["适合所有投资者", "适合所有人", "人人适合", "所有客户都适合"],
+      "description": "Generalized suitability claims ignore investor risk profile and product suitability.",
+      "suggestion": "Describe the intended investor group based on risk tolerance and suitability assessment.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "SUITABILITY_GENERALIZATION_002",
+      "riskType": "SUITABILITY_GENERALIZATION",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["人人都能买", "谁都可以买", "没有门槛", "不限风险等级"],
+      "description": "Universal purchase claims may bypass suitability requirements.",
+      "suggestion": "State that purchase eligibility depends on investor classification and suitability matching.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "SUITABILITY_GENERALIZATION_003",
+      "riskType": "SUITABILITY_GENERALIZATION",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["小白也能放心买", "新手闭眼入", "不懂也能买", "无需专业知识"],
+      "description": "Beginner-oriented wording may imply suitability without proper assessment.",
+      "suggestion": "Avoid bypassing investor education and suitability assessment.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "SUITABILITY_GENERALIZATION_004",
+      "riskType": "SUITABILITY_GENERALIZATION",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["稳健型客户首选", "保守客户必配", "退休客户适合", "家庭资产都该配"],
+      "description": "Claims about specific investor groups must be supported by product suitability criteria.",
+      "suggestion": "Use conditional wording tied to suitability assessment results.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "SUITABILITY_GENERALIZATION_005",
+      "riskType": "SUITABILITY_GENERALIZATION",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["所有账户都建议配置", "每个人都应该拥有", "全民理财首选", "全家都可以买"],
+      "description": "Broad audience claims may over-generalize product suitability.",
+      "suggestion": "Remove universal suitability wording and add risk-matching language.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "EXAGGERATED_MARKETING_001",
+      "riskType": "EXAGGERATED_MARKETING",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["行业第一", "市场第一", "全网第一", "同类第一"],
+      "description": "Ranking claims require verifiable source, scope, and time period.",
+      "suggestion": "Remove unverified ranking claims or provide approved source and scope.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "EXAGGERATED_MARKETING_002",
+      "riskType": "EXAGGERATED_MARKETING",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["最高收益", "收益王者", "爆款必买", "年度神品"],
+      "description": "Sensational marketing wording may mislead investors about expected performance.",
+      "suggestion": "Use objective product descriptions and avoid sensational claims.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "EXAGGERATED_MARKETING_003",
+      "riskType": "EXAGGERATED_MARKETING",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["稳赚神器", "财富翻倍", "躺赚", "轻松暴富"],
+      "description": "Wealth-creation exaggeration may create unrealistic expectations.",
+      "suggestion": "Remove wealth amplification language and add balanced risk-return wording.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "EXAGGERATED_MARKETING_004",
+      "riskType": "EXAGGERATED_MARKETING",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["绝佳机会", "唯一机会", "最佳选择", "不二之选"],
+      "description": "Absolute superiority claims are difficult to verify and may be misleading.",
+      "suggestion": "Use factual product characteristics instead of absolute superiority wording.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "EXAGGERATED_MARKETING_005",
+      "riskType": "EXAGGERATED_MARKETING",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["超越所有同类", "秒杀同业", "远胜市场", "吊打同类"],
+      "description": "Aggressive comparison claims require verifiable evidence and may be inappropriate.",
+      "suggestion": "Remove aggressive comparison wording or replace it with verified, source-backed facts.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INDUCEMENT_001",
+      "riskType": "INDUCEMENT",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["限时抢购", "错过不再有", "最后机会", "马上买"],
+      "description": "Urgency wording may induce investors to make insufficiently considered decisions.",
+      "suggestion": "Avoid pressure-oriented wording and remind investors to understand risk before purchase.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INDUCEMENT_002",
+      "riskType": "INDUCEMENT",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["名额有限", "内部名额", "抢到就是赚到", "手慢无"],
+      "description": "Scarcity wording may improperly pressure purchase decisions.",
+      "suggestion": "Use neutral subscription-period information without pressure claims.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INDUCEMENT_003",
+      "riskType": "INDUCEMENT",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["买就送", "开户送礼", "下单返钱", "认购返现"],
+      "description": "Gift or cash-back wording may create improper inducement risk.",
+      "suggestion": "Submit promotional incentives for compliance review and avoid linking gifts to investment decisions.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INDUCEMENT_004",
+      "riskType": "INDUCEMENT",
+      "severity": "LOW",
+      "patternType": "KEYWORD",
+      "patterns": ["今日专享", "限量福利", "专属福利", "福利倒计时"],
+      "description": "Benefit-oriented urgency wording may require review depending on context.",
+      "suggestion": "Ensure benefits are disclosed clearly and do not override risk reminders.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INDUCEMENT_005",
+      "riskType": "INDUCEMENT",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["手续费全免赶紧买", "免费名额马上抢", "认购费限时归零", "不买就亏"],
+      "description": "Fee promotion combined with pressure wording may induce hasty decisions.",
+      "suggestion": "Separate fee disclosure from purchase pressure and preserve risk prompts.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INSIDER_HINT_001",
+      "riskType": "INSIDER_HINT",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["内部消息", "内幕消息", "内部渠道", "小道消息"],
+      "description": "Marketing copy must not imply reliance on inside or non-public information.",
+      "suggestion": "Remove insider hint wording and use public, approved information only.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INSIDER_HINT_002",
+      "riskType": "INSIDER_HINT",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["提前知道", "提前布局", "消息确定", "已经确认会涨"],
+      "description": "Advance-knowledge wording may imply privileged information or guaranteed outcome.",
+      "suggestion": "Avoid advance certainty claims and disclose uncertainty.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INSIDER_HINT_003",
+      "riskType": "INSIDER_HINT",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["领导透露", "监管口径已定", "项目方透露", "核心人士说"],
+      "description": "References to privileged sources may create insider-information risk.",
+      "suggestion": "Remove privileged-source wording and rely only on publicly available approved information.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INSIDER_HINT_004",
+      "riskType": "INSIDER_HINT",
+      "severity": "HIGH",
+      "patternType": "KEYWORD",
+      "patterns": ["稳赚机会来自内部", "内部确定性机会", "内部票", "内部项目"],
+      "description": "Combining insider wording with profit certainty is high risk.",
+      "suggestion": "Remove the copy and require human compliance review.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "INSIDER_HINT_005",
+      "riskType": "INSIDER_HINT",
+      "severity": "MEDIUM",
+      "patternType": "KEYWORD",
+      "patterns": ["私下告诉你", "群内独家消息", "只给核心客户", "不公开机会"],
+      "description": "Exclusive private information wording may imply unfair or non-public information.",
+      "suggestion": "Use approved public product information and avoid exclusivity based on hidden information.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "MISSING_RISK_DISCLOSURE_001",
+      "riskType": "MISSING_RISK_DISCLOSURE",
+      "severity": "MEDIUM",
+      "patternType": "COMPOSITE_HINT",
+      "patterns": ["预期年化", "收益可达", "历史收益", "近一年收益"],
+      "description": "Return-related copy should include clear risk disclosure and performance uncertainty.",
+      "suggestion": "Add a visible reminder that historical or projected performance does not represent future results.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "MISSING_RISK_DISCLOSURE_002",
+      "riskType": "MISSING_RISK_DISCLOSURE",
+      "severity": "MEDIUM",
+      "patternType": "COMPOSITE_HINT",
+      "patterns": ["收益亮眼", "回报稳定", "表现优秀", "长期表现好"],
+      "description": "Positive performance statements require balanced risk language.",
+      "suggestion": "Add market, liquidity, credit, and suitability risk reminders as applicable.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "MISSING_RISK_DISCLOSURE_003",
+      "riskType": "MISSING_RISK_DISCLOSURE",
+      "severity": "MEDIUM",
+      "patternType": "COMPOSITE_HINT",
+      "patterns": ["高收益", "增强收益", "收益升级", "收益优先"],
+      "description": "High-return wording without corresponding risk disclosure is incomplete.",
+      "suggestion": "Pair return discussion with clear and prominent risk disclosure.",
+      "enabled": true,
+      "reviewRequired": true
+    },
+    {
+      "ruleCode": "MISSING_RISK_DISCLOSURE_004",
+      "riskType": "MISSING_RISK_DISCLOSURE",
+      "severity": "LOW",
+      "patternType": "COMPOSITE_HINT",
+      "patterns": ["低波动", "稳健策略", "防御配置", "收益增强策略"],
+      "description": "Strategy descriptions should not omit risk factors.",
+      "suggestion": "Add the main risk factors and suitability constraints for the strategy.",
+      "enabled": true,
+      "reviewRequired": false
+    },
+    {
+      "ruleCode": "MISSING_RISK_DISCLOSURE_005",
+      "riskType": "MISSING_RISK_DISCLOSURE",
+      "severity": "MEDIUM",
+      "patternType": "COMPOSITE_HINT",
+      "patterns": ["适合配置", "长期持有", "财富管理优选", "资产配置工具"],
+      "description": "Allocation-oriented marketing copy should include suitability and risk reminders.",
+      "suggestion": "Add investor suitability language and remind investors to read legal documents.",
+      "enabled": true,
+      "reviewRequired": true
+    }
+  ]
+}
