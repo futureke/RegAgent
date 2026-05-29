@@ -1,0 +1,70 @@
+{
+  "collectionDate": "2026-05-30",
+  "notes": [
+    "Only official public sources are listed here.",
+    "Current markdown files are article-level excerpts or structured notes, not complete legal databases.",
+    "Synthetic development samples from Task 01 remain in their original directories and should not be treated as official sources."
+  ],
+  "sources": [
+    {
+      "id": "csrc_public_fund_promotion_materials_2020",
+      "title": "公开募集证券投资基金宣传推介材料管理暂行规定",
+      "publisher": "中国证券监督管理委员会",
+      "sourceUrl": "https://www.csrc.gov.cn/csrc/c101899/c1039188/1039188/files/%E3%80%8A%E5%85%AC%E5%BC%80%E5%8B%9F%E9%9B%86%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%AE%A3%E4%BC%A0%E6%8E%A8%E4%BB%8B%E6%9D%90%E6%96%99%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A%E3%80%8B.pdf",
+      "sourceType": "REGULATION",
+      "localPath": "data/knowledge/regulations/public-official/csrc_public_fund_promotion_materials_interim_provisions_2020_excerpt.md",
+      "status": "excerpt",
+      "relevance": ["GUARANTEED_RETURN", "WEAKEN_RISK_DISCLOSURE", "EXAGGERATED_MARKETING", "INDUCEMENT", "MISSING_RISK_DISCLOSURE"]
+    },
+    {
+      "id": "csrc_fund_sales_management_2004",
+      "title": "证券投资基金销售管理办法",
+      "publisher": "中国证券监督管理委员会",
+      "sourceUrl": "https://www.csrc.gov.cn/csrc/c101877/c1029650/content.shtml",
+      "sourceType": "REGULATION",
+      "localPath": "data/knowledge/regulations/public-official/csrc_securities_investment_fund_sales_management_measures_2004_excerpt.md",
+      "status": "excerpt",
+      "relevance": ["GUARANTEED_RETURN", "WEAKEN_RISK_DISCLOSURE", "EXAGGERATED_MARKETING", "MISSING_RISK_DISCLOSURE"]
+    },
+    {
+      "id": "csrc_public_fund_sales_supervision_2020",
+      "title": "公开募集证券投资基金销售机构监督管理办法",
+      "publisher": "中国证券监督管理委员会",
+      "sourceUrl": "https://www.csrc.gov.cn/csrc/c106256/c1653806/content.shtml",
+      "sourceType": "REGULATION",
+      "localPath": "data/knowledge/regulations/public-official/csrc_public_fund_sales_institution_supervision_measures_2020_excerpt.md",
+      "status": "excerpt",
+      "relevance": ["SUITABILITY_GENERALIZATION", "MISSING_RISK_DISCLOSURE"]
+    },
+    {
+      "id": "csrc_investor_suitability_2016",
+      "title": "证券期货投资者适当性管理办法",
+      "publisher": "中国证券监督管理委员会",
+      "sourceUrl": "https://www.csrc.gov.cn/csrc/c101939/c1045348/content.shtml",
+      "sourceType": "REGULATION",
+      "localPath": "data/knowledge/regulations/public-official/csrc_securities_futures_investor_suitability_measures_2016_excerpt.md",
+      "status": "excerpt",
+      "relevance": ["SUITABILITY_GENERALIZATION", "WEAKEN_RISK_DISCLOSURE"]
+    },
+    {
+      "id": "amac_fundraising_suitability_guidelines_2017",
+      "title": "基金募集机构投资者适当性管理实施指引（试行）",
+      "publisher": "中国证券投资基金业协会",
+      "sourceUrl": "https://www.amac.org.cn/fwdt/wyb/jgdjhcpbeian/zcglcpba/xgzc/201912/t20191222_19886.html",
+      "sourceType": "SELF_REGULATORY_RULE",
+      "localPath": "data/knowledge/self-regulatory/public-official/amac_fundraising_institution_investor_suitability_guidelines_2017_excerpt.md",
+      "status": "excerpt",
+      "relevance": ["SUITABILITY_GENERALIZATION", "MISSING_RISK_DISCLOSURE"]
+    },
+    {
+      "id": "nfra_financial_advertising_consumer_protection",
+      "title": "金融广告与消费者权益保护相关公开规则来源",
+      "publisher": "国家金融监督管理总局等公开来源",
+      "sourceUrl": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=949759&generaltype=0&itemId=964",
+      "sourceType": "REGULATORY_GUIDANCE",
+      "localPath": "data/knowledge/regulations/public-official/nfra_financial_advertising_consumer_protection_sources.md",
+      "status": "source_notes",
+      "relevance": ["EXAGGERATED_MARKETING", "INDUCEMENT", "WEAKEN_RISK_DISCLOSURE"]
+    }
+  ]
+}

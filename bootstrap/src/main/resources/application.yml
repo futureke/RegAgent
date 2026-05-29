@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+regagent:
+  compliance:
+    rule-file: data/rules/compliance_rules.json
